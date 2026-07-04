@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="container.css">
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet" href="edit.css">
+    <link rel="stylesheet" href="search.css">
+</head>
+
+<body>
+    <div class="box">
+        <div id=box-header>
+            <h1 class="heading">TASK</h1>
+            <div class="search-area"><input type="text" placeholder=" Search" class="search-input" id="search-inputs" style="display: none;"></div>
+            <div class="search-task"><image src="https://images.vexels.com/media/users/3/132068/isolated/preview/f9bb81e576c1a361c61a8c08945b2c48-search-icon.png" alt="Search Icon" class="search-icon"></div>
+            <button id="Add">Add Task</button>
+        </div>
+
+        <div id="Container" style="display: none;">
+            <div class="input-container">
+                <input class="input-field" id="input-field-heading" type="text" placeholder="Enter Your Task">
+                <input class="input-field" id="input-field-description" type="text" placeholder="Description "> <br>
+            </div>
+            <div class="confirm-container">
+                <button class="cancel-btn" id="btn-cancel">Cancel</button>
+                <button class="confirm-btn" id="btn-confirm">Add</button>
+            </div>
+
+        </div>
+        
+        <div id="H">
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

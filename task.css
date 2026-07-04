@@ -1,0 +1,72 @@
+.task{
+    margin: 10px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    display:flex;
+    padding: 5px;
+}
+
+.checkbox {
+    margin: 5px 6px;
+}
+
+.checkboxContainer {
+    flex-grow: 1;
+}
+
+.checkbox-heading {
+    font-size: larger;
+    color: #5b5b5b;
+    text-transform: capitalize;
+
+}
+
+.checkbox-description {
+    opacity: 0.5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.checkbox-heading,
+.checkbox-description {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.customize{
+    display: flex;
+    align-items: center;
+
+}
+#H{
+    flex-grow: 1;
+}
+
+.edit-btn , .remove-btn{
+    margin: 3px;
+    border: none;
+    border-radius: 10px;
+    background-color: #6b7280;
+    color: #ffffff;
+    padding: 7px 10px 7px 10px;
+    font-size: 11px;
+}
+
+.edit-btn:hover {
+    opacity: 0.75;
+}
+
+.edit-btn:active {
+    background-color: #373b43;
+    transform: scale(0.98);
+}
+
+.remove-btn:hover {
+    opacity: 0.75;
+}
+
+.remove-btn:active {
+    background-color: #373b43;
+    transform: scale(0.98);
+}

@@ -1,0 +1,95 @@
+.edit-input-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.edit-input-field {
+    border: none;
+    text-transform: capitalize;
+    resize: none;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    
+}
+
+.edit-input-field:focus {
+    border: none;
+    outline: none;
+}
+
+#edit-input-field-heading {
+    font-weight: bold;
+    font-size: medium;
+    font-family: Arial, sans-serif;
+    height: 30px;
+    color: #373737;
+}
+
+#edit-input-field-heading:focus {
+    color: #373737;
+}
+
+#edit-input-field-description {
+    opacity: 0.75;
+    height: 30px;
+}
+
+#edit-input-field-description :focus {
+    opacity: 0.2;
+}
+
+#edit-date {
+    width: 18px;
+}
+
+.edit-confirm-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 1px solid #615f5f;
+    padding-top: 10px;
+}
+
+.edit-confirm-btn {
+    background-color: #6b7280;
+    color: white;
+    margin-right: 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px 5px 10px;
+    font-size: small;
+    transition: opacity 0.10s;
+}
+
+
+
+.edit-cancel-btn {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px 5px 10px;
+    font-size: small;
+    margin-right: 8px;
+    transition: opacity 0.10s , background-color 0.15s;
+}
+
+.edit-confirm-btn:hover {
+    opacity: 0.85;
+}
+
+.edit-cancel-btn:hover {
+    opacity: 0.85;
+}
+
+.edit-confirm-btn:active{
+    background-color: #505560;
+    transform: scale(0.98);
+}
+
+.edit-cancel-btn:active{
+    background-color: #505560;
+    transform: scale(0.98);
+}

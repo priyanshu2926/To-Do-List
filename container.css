@@ -1,0 +1,133 @@
+#Container {
+   
+    flex-direction: column;
+    border: 1px solid grey;
+    border-radius: 10px;
+    height: 115px;
+    width: 475px;
+    padding: 7px 0px 13px 4px;
+    margin: 10px 10px 0 10px;
+}
+
+#box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333333;
+}
+
+.heading {
+    color: #333333;
+    margin: 15px 0 10px 20px;
+    flex-grow: 1;
+    align-items: stretch;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+#Add {
+    background-color: #6b7280;
+    color: #ffffff;
+    border: none;
+    border-radius: 17px;
+    padding: 10px 10px 10px 10px;
+    margin: 10px 15px 10px 10px;
+    transition: opacity 0.15s;
+    transition: opacity 0.15s, background-color 0.15s;
+
+}
+
+#Add:hover {
+    opacity: 0.75;
+}
+
+#Add:active {
+    background-color: #373b43;
+    transform: scale(0.98);
+}
+
+.input-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field {
+    border: none;
+    text-transform: capitalize;
+}
+
+.input-field:focus {
+    border: none;
+    outline: none;
+}
+
+#input-field-heading {
+    font-weight: bold;
+    font-size: medium;
+}
+
+#input-field-heading:focus {
+    color: #373737;
+}
+
+#input-field-description {
+    opacity: 0.75;
+}
+
+#input-field-description :focus {
+    opacity: 0.2;
+}
+
+#date {
+    width: 18px;
+}
+
+.confirm-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 1px solid #615f5f;
+    padding-top: 13px;
+}
+
+
+.confirm-btn {
+    background-color: #6b7280;
+    color: white;
+    margin-right: 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px 5px 10px;
+    font-size: small;
+    transition: opacity 0.10s;
+}
+
+.cancel-btn {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px 5px 10px;
+    font-size: small;
+    transition: opacity 0.10s , background-color 0.15s;
+}
+
+.confirm-btn:hover {
+    opacity: 0.85;
+}
+
+.cancel-btn:hover {
+    opacity: 0.85;
+}
+
+.confirm-btn:active{
+    background-color: #505560;
+    transform: scale(0.98);
+}
+.cancel-btn:active{
+    background-color: #505560;
+    transform: scale(0.98);
+}
+
