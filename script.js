@@ -82,11 +82,14 @@ function listing() {
 
 confirmBtn.addEventListener("click", listing);
 
+let removedata = [];
+
 function removeTask(event) {
     let ed = event.target.closest(".task");
     const edid = ed.id;
-    const edindex = DATA.findIndex(DATA => DATA.id == edid);
-    DATA[edindex] = {};
+    const edindex = DATA.findIndex(item => item.id == edid);
+    removedata = DATA.splice(edindex, 1);
+
     ed.remove();
 
 }
@@ -205,7 +208,7 @@ H.addEventListener("click", check);
 H.addEventListener("change", check);
 
 
-function checked() {
+function checked(event) {
     let ed = event.target.closest(".task");
     const edid = ed.id;
     const edindex = DATA.findIndex(DATA => DATA.id == edid);
@@ -264,7 +267,7 @@ searchIcon.addEventListener("click", function () {
     if (document.getElementById("search-inputs").style.display === "none") {
         document.getElementById("search-inputs").style.display = "block";
     }
-    else{
+    else {
         document.getElementById("search-inputs").style.display = "none";
     }
 });
